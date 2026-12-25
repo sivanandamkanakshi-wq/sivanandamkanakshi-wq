@@ -1,0 +1,42 @@
+<svg width="1000" height="340" viewBox="0 0 1000 340" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="340" rx="18" fill="#0B1F3A"/>
+
+  <rect x="35" y="45" width="5" height="250" rx="3" fill="#60A5FA"/>
+
+  <text x="75" y="145" fill="#FFFFFF"
+        font-family="Arial, sans-serif" font-size="38" font-weight="700">
+    ABOUT
+  </text>
+
+  <text x="75" y="195" fill="#60A5FA"
+        font-family="Arial, sans-serif" font-size="38" font-weight="700">
+    ME
+  </text>
+
+  <text x="75" y="235" fill="#CBD5E1"
+        font-family="Arial, sans-serif" font-size="15">
+    FULL STACK DEVELOPER
+  </text>
+
+  <line x1="340" y1="45" x2="340" y2="295" stroke="#334E68"/>
+
+  <g font-family="Arial, sans-serif" font-size="19" fill="#FFFFFF">
+    <circle cx="385" cy="75" r="5" fill="#60A5FA"/>
+    <text x="410" y="82">Focused on Full Stack Development</text>
+
+    <circle cx="385" cy="120" r="5" fill="#60A5FA"/>
+    <text x="410" y="127">Python, Flask and REST APIs</text>
+
+    <circle cx="385" cy="165" r="5" fill="#60A5FA"/>
+    <text x="410" y="172">HTML, CSS, JavaScript and React</text>
+
+    <circle cx="385" cy="210" r="5" fill="#60A5FA"/>
+    <text x="410" y="217">SQLite and SQL</text>
+
+    <circle cx="385" cy="255" r="5" fill="#60A5FA"/>
+    <text x="410" y="262">100+ LeetCode problems solved</text>
+
+    <circle cx="385" cy="300" r="5" fill="#60A5FA"/>
+    <text x="410" y="307">Exploring WebSockets and real-time applications</text>
+  </g>
+</svg>
