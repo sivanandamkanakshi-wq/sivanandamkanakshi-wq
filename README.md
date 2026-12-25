@@ -1,8 +1,12 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1F3A&height=180&section=header&text=KANAKSHI%20SIVANANDAM&fontSize=38&fontColor=FFFFFF&fontAlignY=42&desc=FULL%20STACK%20DEVELOPER%20%7C%20PYTHON%20%7C%20FLASK%20%7C%20REACT%20%7C%20JAVASCRIPT&descSize=13&descAlignY=65&descColor=DCE6F1" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:DB2777,100:06B6D4&height=180&section=header&text=Hi%20there!%20I%27m%20Kanakshi&fontSize=38&fontColor=FFFFFF&fontAlignY=42&desc=FULL%20STACK%20DEVELOPER&descSize=16&descAlignY=65&descColor=FFFFFF" />
 
 <br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1200&color=7C3AED&center=true&vCenter=true&width=800&lines=Interested+in+building+practical+applications;Exploring+Full+Stack+Development;Learning+Python%2C+Flask%2C+React+%26+JavaScript;Turning+ideas+into+real-world+projects" />
+
+</div>
 
 **Building practical solutions through code.**
 
